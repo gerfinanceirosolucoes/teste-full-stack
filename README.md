@@ -1,5 +1,24 @@
 # teste-full-stack
 
+## Dados de Login (teste)
+* email: teste@exemplo.com
+* senha: senha123
+
+## Rodar Docker para testre
+*  docker-compose up --build
+
+## Comandos para banco de dados
+* Se necessário para saber o nome do banco rodar docker ps
+* docker exec -it teste-full-stack-backend-1 php artisan migrate
+* docker exec -it teste-full-stack-backend-1 composer dump-autoload   
+* docker exec -it teste-full-stack-backend-1 php artisan migrate --seed
+
+## Portas
+* Angular: 8082
+* Laravel: 8081
+* phpMyAdmin: 8083
+* MySql: 3307
+
 ## Front-end
 
 Requisitos obrigatórios
